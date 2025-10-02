@@ -32,7 +32,7 @@ Preferred communication style: Simple, everyday language.
 - Single-page application (SPA) with smooth scroll navigation
 - Fixed navigation bar with backdrop blur effect
 - Responsive design supporting mobile, tablet, and desktop viewports
-- Five main sections: Home, About, Projects, Testimonials, Contact
+- Seven main sections: Home (Hero), About, Why Choose Me, Skills (Technologies), Projects, Testimonials, Contact
 
 **Interaction Patterns:**
 - Mobile-first responsive navigation with hamburger menu toggle
@@ -45,7 +45,16 @@ Preferred communication style: Simple, everyday language.
 - CSS transitions for smooth state changes
 - JavaScript-controlled opacity and transform animations
 - Intersection Observer for performance-optimized scroll animations
-- Staggered animations (100ms delay between project cards)
+- Staggered animations with varying delays:
+  - Project cards: 100ms delay between each card
+  - Skill cards: 50ms delay between each technology icon
+  - Feature cards: 150ms delay between each feature
+  - Testimonial cards: 200ms delay between each testimonial
+- Advanced CSS animations:
+  - Float animation for hero profile image
+  - Bounce animation for icons on hover (icon-bounce class)
+  - Button ripple effect on hover (btn-animate class)
+  - Scale and transform effects on card hover states
 
 **Component Architecture:**
 - Reusable card patterns for projects and testimonials
@@ -56,24 +65,79 @@ Preferred communication style: Simple, everyday language.
 ### Content Structure
 
 **Hero Section:**
-- Greeting headline and professional title
-- Two primary CTAs: "Learn More" and "Download CV"
-- Profile image placeholder
+- Enhanced gradient background with layered patterns (orange, turquoise, purple overlays)
+- Animated profile image with gradient border and floating animation
+- Greeting headline with gradient text effect: "Hey, I'm Ange AKONDE"
+- Professional title: "Développeur FullStack | BigSixteen"
+- Two primary CTAs with ripple hover effects: "En savoir plus" and "Télécharger mon CV"
+
+**About Section:**
+- Three paragraphs describing expertise and approach
+- Replaced programming languages grid with gradient image placeholder
+- Focus on technologies: JavaScript, React, Node.js
+- Professional description emphasizing creativity and technical rigor
+
+**Why Choose Me Section (Pourquoi me choisir ?):**
+- Three feature cards with distinct color borders:
+  1. Performance optimale (Primary orange) - Fast, optimized applications
+  2. Solutions innovantes (Secondary turquoise) - Modern technologies and best practices
+  3. Livraison rapide (Tertiary purple) - Timely delivery with transparent communication
+- Each card includes icon, title, and description
+- Animated entrance with staggered delays
+
+**Technologies Section (Technologies maîtrisées):**
+- Grid of 12 technology icons with labels:
+  1. JavaScript (yellow)
+  2. React (blue)
+  3. Node.js (green)
+  4. Tailwind CSS (cyan)
+  5. TypeScript (purple)
+  6. Git (gray)
+  7. HTML5 (orange)
+  8. CSS3 (blue)
+  9. Vue.js (blue-green)
+  10. MongoDB (blue-gray)
+  11. VS Code (blue)
+  12. API REST (indigo)
+- Responsive grid: 2 columns on mobile, 4 on tablet, 6 on desktop
+- Hover effects: scale, icon bounce, color transitions
 
 **Projects Grid:**
 - Modern card-based layout showcasing six portfolio projects:
-  - Portfolio de Ore Gauthier
-  - Models Academy Management
-  - Code Capital
-  - Portfolio de Merveille Susuni
-  - Portfolio du président DJANGOUN
-  - FuturCraft Institut
-- Each card includes project image, title, and "Visit Site" button
+  - Portfolio de Ore Gauthier (Primary gradient)
+  - Models Academy Management (Secondary gradient)
+  - Code Capital (Tertiary gradient)
+  - Portfolio de Merveille Susuni (Orange-red gradient)
+  - Portfolio du président DJANGOUN (Blue-indigo gradient)
+  - FuturCraft Institut (Green-emerald gradient)
+- Each card includes gradient background, SVG icon, title, description, and "Visiter le site" button
+- Hover effects: lift animation, shadow enhancement, icon scale
 
-**Contact Form:**
-- Simple three-field form (Name, Email, Message)
-- Contact information display (Email, Phone, WhatsApp)
-- Social media links (Facebook, Instagram, Twitter, LinkedIn)
+**Testimonials Section:**
+- Three testimonial cards with client feedback
+- Each card includes: avatar circle with initials, client name, role, quote, and 5-star rating
+- Testimonials from: Ore Gauthier, Merveille Susuni, FuturCraft Institut
+- Slide-in animations from left with staggered delays
+
+**Contact Section:**
+- Two-column layout: form on left, contact info on right
+- Contact form with three fields: Name, Email, Message
+- Submit button with loading state animation
+- Contact information cards:
+  - Email: contact@bigsixteen.dev
+  - Phone: +243 XX XXX XXXX
+  - WhatsApp: +243 XX XXX XXXX
+- Social media section with gradient background
+- Four social media links: Facebook, Instagram, Twitter, LinkedIn
+
+**Footer:**
+- Four-column layout:
+  1. Brand section: BigSixteen logo and description
+  2. Quick links: Accueil, À propos, Compétences, Projets
+  3. Services: Développement Web, Applications Mobile, Consulting, Maintenance
+  4. Contact: Email, Phone, Location (Kinshasa, RDC)
+- Bottom section: Copyright notice and social media icons
+- Hover effects on all links
 
 ### Performance Considerations
 

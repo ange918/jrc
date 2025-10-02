@@ -33,3 +33,7 @@ externalPort = 80
 [[ports]]
 localPort = 41065
 externalPort = 3000
+
+[deployment]
+deploymentTarget = "autoscale"
+run = ["python3", "-m", "http.server", "5000"]

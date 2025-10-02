@@ -25,8 +25,8 @@ Preferred communication style: Simple, everyday language.
   - Dark neutral: `#1E1E1E` (dark gray/black)
   - Light background: `#FFFFFF` (white) with `#F5F5F5` (light gray)
 - Typography hierarchy using Google Fonts:
-  - Headings: Poppins/Montserrat (bold, modern)
-  - Body text: Open Sans (clean, readable)
+  - Headings: Fraunces (elegant serif, similar to Recoleta)
+  - Body text: Montserrat (clean, modern sans-serif)
 
 **Layout Structure:**
 - Single-page application (SPA) with smooth scroll navigation
@@ -160,8 +160,8 @@ Preferred communication style: Simple, everyday language.
 - Custom configuration: Extended theme with custom colors and fonts
 
 **Google Fonts:**
-- Fonts loaded: Montserrat, Poppins, Open Sans
-- Weights: 300, 400, 600, 700, 800
+- Fonts loaded: Fraunces, Montserrat
+- Weights: Fraunces (400, 600, 700, 800, 900), Montserrat (300, 400, 500, 600, 700)
 - Optimization: Preconnect hints for performance
 
 ### Potential Future Integrations

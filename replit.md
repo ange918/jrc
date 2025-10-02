@@ -18,12 +18,12 @@ Preferred communication style: Simple, everyday language.
 - **Vanilla JavaScript** - Client-side interactivity and animations
 
 **Design System:**
-- Color palette inspired by Flutterwave:
-  - Primary (accent): `#FF8C00` (vibrant orange)
-  - Secondary: `#00BFA6` (turquoise green)
-  - Tertiary: `#7C4DFF` (vivid purple)
-  - Dark neutral: `#1E1E1E` (dark gray/black)
-  - Light background: `#FFFFFF` (white) with `#F5F5F5` (light gray)
+- Color palette: Elegant black and white theme
+  - Primary (accent): `#000000` (black)
+  - Secondary: `#4A4A4A` (medium gray)
+  - Tertiary: `#8B8B8B` (light gray)
+  - Dark: `#000000` (pure black)
+  - Light: `#FFFFFF` (white)
 - Typography hierarchy using Google Fonts:
   - Headings: Fraunces (elegant serif, similar to Recoleta)
   - Body text: Montserrat (clean, modern sans-serif)

@@ -16,11 +16,11 @@
             theme: {
                 extend: {
                     colors: {
-                        primary: '#FF8C00',
-                        secondary: '#00BFA6',
-                        tertiary: '#7C4DFF',
-                        dark: '#1E1E1E',
-                        light: '#F5F5F5',
+                        primary: '#000000',
+                        secondary: '#4A4A4A',
+                        tertiary: '#8B8B8B',
+                        dark: '#000000',
+                        light: '#FFFFFF',
                     },
                     fontFamily: {
                         heading: ['Fraunces', 'serif'],
@@ -40,10 +40,10 @@
         }
         
         .hero-bg {
-            background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(0, 191, 166, 0.1) 50%, rgba(124, 77, 255, 0.1) 100%),
-                        radial-gradient(circle at 20% 50%, rgba(255, 140, 0, 0.2) 0%, transparent 50%),
-                        radial-gradient(circle at 80% 80%, rgba(0, 191, 166, 0.2) 0%, transparent 50%),
-                        radial-gradient(circle at 40% 20%, rgba(124, 77, 255, 0.2) 0%, transparent 50%);
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.03) 0%, rgba(74, 74, 74, 0.05) 50%, rgba(139, 139, 139, 0.03) 100%),
+                        radial-gradient(circle at 20% 50%, rgba(0, 0, 0, 0.05) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(74, 74, 74, 0.05) 0%, transparent 50%),
+                        radial-gradient(circle at 40% 20%, rgba(139, 139, 139, 0.05) 0%, transparent 50%);
             background-size: cover;
             position: relative;
         }
@@ -81,8 +81,8 @@
         }
         
         @keyframes pulse-glow {
-            0%, 100% { box-shadow: 0 0 20px rgba(255, 140, 0, 0.5); }
-            50% { box-shadow: 0 0 40px rgba(255, 140, 0, 0.8), 0 0 60px rgba(0, 191, 166, 0.5); }
+            0%, 100% { box-shadow: 0 0 20px rgba(0, 0, 0, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(0, 0, 0, 0.5), 0 0 60px rgba(74, 74, 74, 0.3); }
         }
         
         .btn-animate {

@@ -1,0 +1,41 @@
+Crée-moi un site portfolio moderne et minimaliste en HTML, Tailwind CSS et JavaScript, inspiré du design que l’on retrouve sur Pinterest (maquette Figma UI/UX de portfolio personnel). 
+
+Le contenu doit être basé sur ces informations : 
+
+- Nom : Ange AKONDE
+- Titre : Développeur FullStack (alias BigSixteen)
+- Photo de profil (placeholder)
+- Sections principales :
+   1. Accueil : "Hey, I’m Ange AKONDE" + sous-titre "Développeur FullStack | BigSixteen" + deux boutons ("En savoir plus", "Télécharger mon CV")
+   2. À propos : texte de présentation (passionné par les nouvelles technologies, maîtrise JavaScript, React, Node.js, etc.)
+   3. Projets : afficher en grille des cartes modernes avec image, titre du projet et bouton "Visiter le site".
+      - Portfolio de Ore Gauthier
+      - Models Academy Management
+      - Code Capital
+      - Portfolio de Merveille Susuni
+      - Portfolio du président DJANGOUN
+      - FuturCraft Institut
+   4. Témoignages : cartes avec photo ronde, nom, citation/avis
+   5. Contact : formulaire simple (Nom, Email, Message, bouton "Envoyer le message") + infos de contact (Email, Téléphone, WhatsApp) + icônes réseaux sociaux (Facebook, Instagram, Twitter, LinkedIn)
+
+Style/design attendu :
+- Palette de couleurs inspirée de Flutterwave :
+   * Couleur principale (accent) : #FF8C00 (orange vif)
+   * Couleur secondaire : #00BFA6 (vert turquoise)
+   * Couleur tertiaire : #7C4DFF (violet vif)
+   * Couleur neutre sombre : #1E1E1E (gris/noir)
+   * Fond clair : #FFFFFF (blanc)
+   * Gris clair : #F5F5F5
+- Typographie :
+   * Titres : Montserrat ou Poppins (gras, moderne)
+   * Textes/paragraphe : Open Sans (sobre et lisible)
+- Design très aéré avec beaucoup de white space.
+- Boutons arrondis avec ombres légères et hover coloré.
+- Projets en **grille moderne** (cards avec hover effect).
+- Transitions douces (animations Tailwind/JS).
+- Responsive design (mobile / tablette / desktop).
+
+Technologies :
+- HTML
+- Tailwind CSS
+- JavaScript (pour l’interactivité légère, par ex. menu burger mobile, animations de scroll)
